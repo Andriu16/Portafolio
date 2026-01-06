@@ -1,0 +1,839 @@
+@font-face {
+    font-family: Onest Variable;
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url(data:font/woff2;base64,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) format("woff2-variations");
+    unicode-range: U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F
+}
+
+@font-face {
+    font-family: Onest Variable;
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url(/_astro/onest-cyrillic-wght-normal.okE7jKFK.woff2) format("woff2-variations");
+    unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116
+}
+
+@font-face {
+    font-family: Onest Variable;
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url(/_astro/onest-latin-ext-wght-normal.NATBPiDw.woff2) format("woff2-variations");
+    unicode-range: U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF
+}
+
+@font-face {
+    font-family: Onest Variable;
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url(/_astro/onest-latin-wght-normal.ycwkluYs.woff2) format("woff2-variations");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD
+}
+
+header[data-astro-cid-3ef6ksr2] {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    backdrop-filter: blur(10px);
+    box-shadow: #00000003 0 0 10px;
+    z-index: 1000
+}
+
+.Header[data-astro-cid-3ef6ksr2] {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px
+}
+
+.Menu-Movil[data-astro-cid-3ef6ksr2] {
+    display: none
+}
+
+.Menu[data-astro-cid-3ef6ksr2] {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    align-items: center
+}
+
+li[data-astro-cid-3ef6ksr2] {
+    letter-spacing: .05rem
+}
+
+.Menu_Item[data-astro-cid-3ef6ksr2] a[data-astro-cid-3ef6ksr2] {
+    font-weight: 600;
+    font-size: inherit;
+    color: #fff;
+    text-decoration: none;
+    position: relative
+}
+
+.Menu_Item[data-astro-cid-3ef6ksr2] a[data-astro-cid-3ef6ksr2] {
+    font-weight: 600;
+    font-size: inherit;
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+    transition: all 20s ease
+}
+
+.Menu_Item[data-astro-cid-3ef6ksr2] a[data-astro-cid-3ef6ksr2]:hover {
+    color: #1aaaff
+}
+
+.Menu-Item_a[data-astro-cid-3ef6ksr2]:after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #1aaaff;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform .6s ease-out
+}
+
+.Menu-Item_a[data-astro-cid-3ef6ksr2]:hover:after {
+    transform: scaleX(1);
+    transform-origin: bottom left
+}
+
+.Menu-Item_Button[data-astro-cid-3ef6ksr2] {
+    display: inline-flex;
+    font-weight: 600;
+    background: #171f26;
+    padding: .5rem 2rem;
+    font-size: inherit;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3rem;
+    letter-spacing: .05rem;
+    transition: all .8s ease
+}
+
+.Menu-Item_Button[data-astro-cid-3ef6ksr2]:hover {
+    background: #1aaaff
+}
+
+.inactive[data-astro-cid-3ef6ksr2] {
+    display: none
+}
+
+.Menu-iphone[data-astro-cid-3ef6ksr2] {
+    background-color: #0c151d;
+    inset: 0;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    border-radius: 0rem 0rem 0rem 50.5rem
+}
+
+.Menu-iphone[data-astro-cid-3ef6ksr2] svg[data-astro-cid-3ef6ksr2] {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    height: 3rem;
+    width: 3rem
+}
+
+.Menu_iphone-ul[data-astro-cid-3ef6ksr2] {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center
+}
+
+b[data-astro-cid-3ef6ksr2] {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: .05rem;
+    text-decoration: underline
+}
+
+.Menu_iphone-a[data-astro-cid-3ef6ksr2] {
+    color: #fff;
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: .05rem;
+    text-decoration: underline;
+    text-decoration-color: #1aaaff
+}
+
+@media screen and (max-width: 768px) {
+    .Menu-container[data-astro-cid-3ef6ksr2] {
+        display:none
+    }
+
+    .Menu-Movil[data-astro-cid-3ef6ksr2] {
+        display: block
+    }
+
+    .Logo[data-astro-cid-3ef6ksr2] {
+        height: 15rem;
+        width: 15rem
+    }
+
+    .Menu-Movil[data-astro-cid-3ef6ksr2] img[data-astro-cid-3ef6ksr2] {
+        height: 3rem;
+        width: 3rem
+    }
+
+    .Header[data-astro-cid-3ef6ksr2] {
+        padding: 0 33px
+    }
+
+    .Menu-Item_Button[data-astro-cid-3ef6ksr2] {
+        font-weight: 600;
+        font-size: 2rem;
+        padding: 1rem 2rem
+    }
+}
+
+.container-footer[data-astro-cid-sz7xmlte] {
+    position: relative;
+    padding: 3rem 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.container-footer[data-astro-cid-sz7xmlte] p[data-astro-cid-sz7xmlte] {
+    font-weight: 600;
+    font-size: inherit;
+    color: #fff;
+    margin: 0
+}
+
+.MenuFooter[data-astro-cid-sz7xmlte] {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 0
+}
+
+li[data-astro-cid-sz7xmlte] {
+    letter-spacing: .05rem
+}
+
+.Menu_Item-Sobremi[data-astro-cid-sz7xmlte] a[data-astro-cid-sz7xmlte] {
+    font-weight: 600;
+    font-size: inherit;
+    color: #fafafa;
+    text-decoration: none;
+    position: relative;
+    transition: all .8s ease
+}
+
+.Menu_Item-a[data-astro-cid-sz7xmlte]:after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--color);
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform .8s ease-out
+}
+
+.Menu_Item-a[data-astro-cid-sz7xmlte]:hover:after {
+    transform: scaleX(1);
+    transform-origin: bottom left
+}
+
+.Menu-Item_contacto[data-astro-cid-sz7xmlte] {
+    display: inline-flex;
+    font-weight: 600;
+    font-size: inherit;
+    background: #171f26;
+    padding: .5rem 2rem;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3rem;
+    letter-spacing: .05rem;
+    transition: .5s;
+    transition-property: box-shadow;
+    transition: all .8s ease
+}
+
+.Menu-Item_contacto[data-astro-cid-sz7xmlte]:hover {
+    background: #1aaaff
+}
+
+@media screen and (max-width: 768px) {
+    .container-footer[data-astro-cid-sz7xmlte] {
+        flex-direction:column;
+        margin: 0px 15rem;
+        align-items: center
+    }
+
+    .MenuFooter[data-astro-cid-sz7xmlte] {
+        margin-top: 2rem;
+        text-align: center;
+        justify-content: center
+    }
+
+    .Menu_Item-Sobremi[data-astro-cid-sz7xmlte] {
+        margin-bottom: 1rem
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Onest Variable,system-ui,sans-serif
+}
+
+body {
+    background: #0c151d;
+    overflow-x: hidden
+}
+
+.section-principal[data-astro-cid-vqurjs62] {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    position: relative
+}
+
+.container-principal[data-astro-cid-vqurjs62] {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(500px,1fr));
+    align-items: center;
+    gap: 1rem;
+    max-width: 1200px;
+    margin: 0 auto
+}
+
+.containerLeft[data-astro-cid-vqurjs62] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 0 33px
+}
+
+.container-Presentacion[data-astro-cid-vqurjs62] {
+    display: flex;
+    padding: 1.75rem;
+    align-items: center;
+    justify-content: center;
+    background: #171f26;
+    border-radius: 16px;
+    border: 2px solid white;
+    backdrop-filter: blur(20px);
+    flex-wrap: wrap;
+    gap: 1rem
+}
+
+.container-Presentacion[data-astro-cid-vqurjs62] img[data-astro-cid-vqurjs62] {
+    width: 4.5rem;
+    height: 4.5rem;
+    object-fit: cover
+}
+
+.container-Saludo[data-astro-cid-vqurjs62] p[data-astro-cid-vqurjs62] {
+    font-size: 2.125rem;
+    line-height: 2.563rem;
+    font-weight: 500;
+    color: #fff;
+    margin: 0
+}
+
+.container-Saludo[data-astro-cid-vqurjs62] span[data-astro-cid-vqurjs62] {
+    color: #1aaaff
+}
+
+.container-Saludo[data-astro-cid-vqurjs62] h1[data-astro-cid-vqurjs62] {
+    color: #1aaaff;
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 4.875rem;
+    margin: 0
+}
+
+.container-Profesion[data-astro-cid-vqurjs62] {
+    color: #1aaaff;
+    height: 70px;
+    font-size: 2.0625rem;
+    font-weight: 900;
+    line-height: 2.5rem;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.menu-Social[data-astro-cid-vqurjs62] {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    letter-spacing: .05rem;
+    padding: 0;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap
+}
+
+.menu-Social[data-astro-cid-vqurjs62] a[data-astro-cid-vqurjs62] {
+    display: flex;
+    padding: .5rem 1rem;
+    color: #fff;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    text-decoration: none;
+    border-radius: 3.125rem;
+    background: #171f26;
+    align-items: center;
+    gap: .4375rem;
+    transition: all .8s ease
+}
+
+.menu-Social[data-astro-cid-vqurjs62] a[data-astro-cid-vqurjs62]:hover {
+    background: #1aaaff
+}
+
+.Github[data-astro-cid-vqurjs62] {
+    width: 24px;
+    height: 24px
+}
+
+.containerRight[data-astro-cid-vqurjs62] {
+    display: flex;
+    justify-content: center;
+    padding: 0 33px
+}
+
+.containerRight[data-astro-cid-vqurjs62] img[data-astro-cid-vqurjs62] {
+    width: 28rem;
+    height: 28rem;
+    object-fit: cover;
+    border-radius: 80px
+}
+
+.container-Flecha[data-astro-cid-vqurjs62] {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex-grow: 1
+}
+
+.container-Flecha_button[data-astro-cid-vqurjs62] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    height: 3.3rem;
+    width: 3.3rem
+}
+
+.container-Flecha_button[data-astro-cid-vqurjs62]:hover {
+    box-shadow: 0 0 4px #1aaaff,0 0 10px #1aaaff,0 0 10px #1aaaff,0 0 10px #1aaaff
+}
+
+.container-Flecha_button[data-astro-cid-vqurjs62] img[data-astro-cid-vqurjs62] {
+    width: 4rem;
+    height: 4rem
+}
+
+.container-Flecha[data-astro-cid-vqurjs62] p[data-astro-cid-vqurjs62] {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: .17rem
+}
+
+.Sobremi[data-astro-cid-47orfwol] {
+    padding-block:3rem;position: relative
+}
+
+.container-Sobremi[data-astro-cid-47orfwol] {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(500px,1fr));
+    align-items: center;
+    gap: 1rem;
+    max-width: 1200px;
+    margin: 0 auto
+}
+
+.containerLeft[data-astro-cid-47orfwol] {
+    display: flex;
+    justify-content: center;
+    padding: 0 33px
+}
+
+.containerLeft[data-astro-cid-47orfwol] img[data-astro-cid-47orfwol] {
+    width: 100%;
+    height: auto;
+    object-fit: contain
+}
+
+.containerRight[data-astro-cid-47orfwol] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.875rem
+}
+
+.containerRight[data-astro-cid-47orfwol] h2[data-astro-cid-47orfwol] {
+    color: #1aaaff;
+    font-size: 5rem;
+    font-weight: 700;
+    line-height: 6.3125rem;
+    margin: 0;
+    padding: 0 33px
+}
+
+.menu-sobremi[data-astro-cid-47orfwol] {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0 33px;
+    margin: 0 transition: all .8s ease
+}
+
+.estudios[data-astro-cid-47orfwol],.Skills[data-astro-cid-47orfwol] {
+    letter-spacing: .05rem;
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #fff;
+    text-decoration: none;
+    padding: .5rem 2rem;
+    background: #171f26;
+    border-radius: 3rem;
+    transition: all .8s ease
+}
+
+.menu-sobremi_perfil[data-astro-cid-47orfwol] {
+    padding: .5rem 2rem;
+    background: #171f26;
+    border-radius: 3rem;
+    letter-spacing: .05rem;
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #fff;
+    text-decoration: none;
+    transition: all .8s ease
+}
+
+.menu-sobremi[data-astro-cid-47orfwol] a[data-astro-cid-47orfwol]:hover {
+    color: #fff;
+    padding: .5rem 2rem;
+    background: #1aaaff;
+    border-radius: 3rem;
+    transition: all .8s ease
+}
+
+.containerRight-Perfil[data-astro-cid-47orfwol] {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.7rem;
+    padding: 0 33px
+}
+
+strong[data-astro-cid-47orfwol] {
+    color: #1aaaff
+}
+
+#resaltador[data-astro-cid-47orfwol] {
+    font-weight: 700
+}
+
+.containerRight-buttom[data-astro-cid-47orfwol] {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    letter-spacing: .05rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0 33px
+}
+
+.containerRight-buttom[data-astro-cid-47orfwol] a[data-astro-cid-47orfwol] {
+    display: flex;
+    padding: .5rem 1rem;
+    color: #fff;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    text-decoration: none;
+    border-radius: 3.125rem;
+    background: #171f26;
+    align-items: center;
+    gap: .4375rem;
+    transition: all .8s ease
+}
+
+.containerRight-buttom[data-astro-cid-47orfwol] a[data-astro-cid-47orfwol]:hover {
+    background: #1aaaff
+}
+
+.inactive[data-astro-cid-47orfwol] {
+    display: none
+}
+
+.listado-estudios[data-astro-cid-47orfwol] {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 1rem;
+    padding: 0 33px;
+    margin-top: 10px;
+    color: #fff
+}
+
+.listado-estudios[data-astro-cid-47orfwol] p[data-astro-cid-47orfwol] {
+    margin: 0
+}
+
+.listado-estudios[data-astro-cid-47orfwol] li[data-astro-cid-47orfwol] {
+    display: flex;
+    align-items: center;
+    gap: 1rem
+}
+
+.listado-estudios[data-astro-cid-47orfwol] img[data-astro-cid-47orfwol] {
+    width: 1.5rem;
+    height: auto;
+    object-fit: contain
+}
+
+.listado-estudios[data-astro-cid-47orfwol] a[data-astro-cid-47orfwol] {
+    color: #fff;
+    text-decoration: none;
+    line-height: 1.7rem;
+    transition: all .8s ease
+}
+
+.listado-estudios[data-astro-cid-47orfwol] a[data-astro-cid-47orfwol]:hover {
+    color: #1aaaff;
+    text-decoration: underline
+}
+
+.listado-estudios[data-astro-cid-47orfwol] small[data-astro-cid-47orfwol] {
+    font-size: .875rem;
+    font-weight: 400;
+    line-height: 1.7rem
+}
+
+.containerRight-Skills[data-astro-cid-47orfwol] {
+    height: auto;
+    width: 100%;
+    grid-template-columns: repeat(auto-fill,minmax(100px,1fr));
+    gap: 2rem;
+    padding: 0 33px;
+    margin: 1rem 0;
+    transition: all .8s ease
+}
+
+article[data-astro-cid-47orfwol] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1.3125rem;
+    align-items: center;
+    gap: .5rem;
+    background-color: #171f26;
+    border-radius: .625rem
+}
+
+.containerRight-Skills[data-astro-cid-47orfwol] h2[data-astro-cid-47orfwol] {
+    font-size: 1rem;
+    line-height: 1.7rem;
+    font-weight: 700;
+    color: #fff
+}
+
+.containerRight-Skills[data-astro-cid-47orfwol] img[data-astro-cid-47orfwol] {
+    width: 3.125rem;
+    height: 3.125rem;
+    object-fit: contain
+}
+
+.containerRight-Skills_hover[data-astro-cid-47orfwol] {
+    transition: all .8s ease
+}
+
+.containerRight-Skills_hover[data-astro-cid-47orfwol]:hover {
+    transition: all .8s ease;
+    box-shadow: 0 0 4px #fff,0 0 10px #fff,0 0 10px #fff,0 0 10px #fff
+}
+
+.Portafolio[data-astro-cid-yufsaqb3] {
+    padding-block:3rem;position: relative
+}
+
+.container-Primary[data-astro-cid-yufsaqb3] {
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin: 0 auto
+}
+
+.container-Primary[data-astro-cid-yufsaqb3] h2[data-astro-cid-yufsaqb3] {
+    color: #1aaaff;
+    font-size: 5rem;
+    font-weight: 700;
+    line-height: 6.3125rem;
+    margin: 0;
+    padding: 0 33px
+}
+
+.container-Portafolio[data-astro-cid-yufsaqb3] {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(500px,1fr));
+    align-items: stretch;
+    row-gap: 2rem
+}
+
+.container-Portafolio_Tajeta[data-astro-cid-yufsaqb3] {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 12px;
+    background-color: #171f26;
+    margin: 0 33px
+}
+
+.container-Portafolio_img[data-astro-cid-yufsaqb3] {
+    border-radius: 12px 12px 0rem 0rem;
+    justify-content: flex-end;
+    align-items: center;
+    align-self: stretch;
+    object-fit: cover
+}
+
+.container-Portafolio_Descripcion[data-astro-cid-yufsaqb3] {
+    display: flex;
+    padding: 0rem 2rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    align-self: stretch;
+    height: 100%
+}
+
+.container-Portafolio_Descripcion[data-astro-cid-yufsaqb3] h3[data-astro-cid-yufsaqb3] {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin: 0;
+    padding: 1rem 0;
+    border-bottom: 1px solid #6C757D;
+    width: 100%;
+    letter-spacing: .05rem
+}
+
+.menu-tecnologias[data-astro-cid-yufsaqb3] {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    letter-spacing: .05rem;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 1rem 0;
+    width: 100%
+}
+
+.menu-tecnologias[data-astro-cid-yufsaqb3] li[data-astro-cid-yufsaqb3] {
+    display: flex;
+    align-items: center;
+    gap: .5rem
+}
+
+.menu-tecnologias[data-astro-cid-yufsaqb3] p[data-astro-cid-yufsaqb3] {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.7rem;
+    margin: 0
+}
+
+.menu-tecnologias[data-astro-cid-yufsaqb3] img[data-astro-cid-yufsaqb3] {
+    width: 20px;
+    height: 20px;
+    object-fit: scale-down
+}
+
+.container-Portafolio_p[data-astro-cid-yufsaqb3] {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.7rem;
+    margin: 0;
+    padding: 1rem 0;
+    border-top: 1px solid #6C757D
+}
+
+.container-Portafolio_Button[data-astro-cid-yufsaqb3] {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    letter-spacing: .05rem;
+    padding: 1rem 0;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+    border-top: 1px solid #6C757D;
+    width: 100%;
+    border-radius: 0rem 0rem 12px 12px
+}
+
+.container-Portafolio_Button[data-astro-cid-yufsaqb3] a[data-astro-cid-yufsaqb3] {
+    display: flex;
+    align-items: center;
+    gap: .4375rem;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.7rem;
+    margin: 0;
+    padding: .5rem 1rem;
+    border-radius: 3.125rem;
+    text-decoration: none;
+    background: #171f26;
+    border: 2px solid rgb(26,170,255)
+}
+
+.container-Portafolio_Button[data-astro-cid-yufsaqb3] a[data-astro-cid-yufsaqb3] {
+    box-shadow: 0 0 10px #1aaaff;
+    transition: all .8s ease
+}
+
+.container-Portafolio_Button[data-astro-cid-yufsaqb3] a[data-astro-cid-yufsaqb3]:hover {
+    box-shadow: 0 0 4px #1aaaff,0 0 10px #1aaaff,0 0 10px #1aaaff,0 0 10px #1aaaff
+}
